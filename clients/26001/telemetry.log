@@ -1,333 +1,360 @@
 ==================================================
- FECHA: 2026-08-13
+ FECHA: 2026-12-04
 ==================================================
-[11:51:00] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:45:32] [Código: LIC-011] - Error de red con Supabase: [Errno 11001] getaddrinfo failed
+Traceback:
+  Traceback (most recent call last):
+    File "httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    File "httpx\_transports\default.py", line 250, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 256, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 236, in handle_request
+    File "httpcore\_sync\connection.py", line 101, in handle_request
+    File "httpcore\_sync\connection.py", line 78, in handle_request
+    File "httpcore\_sync\connection.py", line 124, in _connect
+    File "httpcore\_backends\sync.py", line 207, in connect_tcp
+    File "contextlib.py", line 162, in __exit__
+    File "httpcore\_exceptions.py", line 14, in map_exceptions
+  httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\core\utils\supabase_validator.py", line 64, in _call_rpc
+    File "httpx\_api.py", line 304, in post
+    File "httpx\_api.py", line 109, in request
+    File "httpx\_client.py", line 825, in request
+    File "httpx\_client.py", line 914, in send
+    File "httpx\_client.py", line 942, in _send_handling_auth
+    File "httpx\_client.py", line 979, in _send_handling_redirects
+    File "httpx\_client.py", line 1014, in _send_single_request
+    File "httpx\_transports\default.py", line 249, in handle_request
+    File "contextlib.py", line 162, in __exit__
+    File "httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+  httpx.ConnectError: [Errno 11001] getaddrinfo failed
 ----------------------------------------
-[11:28:53] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:45:32] [Código: LIC-011] - Error de red con Supabase: [Errno 11001] getaddrinfo failed
+Traceback:
+  Traceback (most recent call last):
+    File "httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    File "httpx\_transports\default.py", line 250, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 256, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 236, in handle_request
+    File "httpcore\_sync\connection.py", line 101, in handle_request
+    File "httpcore\_sync\connection.py", line 78, in handle_request
+    File "httpcore\_sync\connection.py", line 124, in _connect
+    File "httpcore\_backends\sync.py", line 207, in connect_tcp
+    File "contextlib.py", line 162, in __exit__
+    File "httpcore\_exceptions.py", line 14, in map_exceptions
+  httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\core\utils\supabase_validator.py", line 64, in _call_rpc
+    File "httpx\_api.py", line 304, in post
+    File "httpx\_api.py", line 109, in request
+    File "httpx\_client.py", line 825, in request
+    File "httpx\_client.py", line 914, in send
+    File "httpx\_client.py", line 942, in _send_handling_auth
+    File "httpx\_client.py", line 979, in _send_handling_redirects
+    File "httpx\_client.py", line 1014, in _send_single_request
+    File "httpx\_transports\default.py", line 249, in handle_request
+    File "contextlib.py", line 162, in __exit__
+    File "httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+  httpx.ConnectError: [Errno 11001] getaddrinfo failed
 ----------------------------------------
-[11:25:29] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:45:23] [Código: LIC-011] - Error de red con Supabase: [Errno 11001] getaddrinfo failed
+Traceback:
+  Traceback (most recent call last):
+    File "httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    File "httpx\_transports\default.py", line 250, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 256, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 236, in handle_request
+    File "httpcore\_sync\connection.py", line 101, in handle_request
+    File "httpcore\_sync\connection.py", line 78, in handle_request
+    File "httpcore\_sync\connection.py", line 124, in _connect
+    File "httpcore\_backends\sync.py", line 207, in connect_tcp
+    File "contextlib.py", line 162, in __exit__
+    File "httpcore\_exceptions.py", line 14, in map_exceptions
+  httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\core\utils\supabase_validator.py", line 64, in _call_rpc
+    File "httpx\_api.py", line 304, in post
+    File "httpx\_api.py", line 109, in request
+    File "httpx\_client.py", line 825, in request
+    File "httpx\_client.py", line 914, in send
+    File "httpx\_client.py", line 942, in _send_handling_auth
+    File "httpx\_client.py", line 979, in _send_handling_redirects
+    File "httpx\_client.py", line 1014, in _send_single_request
+    File "httpx\_transports\default.py", line 249, in handle_request
+    File "contextlib.py", line 162, in __exit__
+    File "httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+  httpx.ConnectError: [Errno 11001] getaddrinfo failed
 ----------------------------------------
-[10:55:09] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:45:18] [Código: LIC-011] - Error de red con Supabase: [Errno 11001] getaddrinfo failed
+Traceback:
+  Traceback (most recent call last):
+    File "httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    File "httpx\_transports\default.py", line 250, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 256, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 236, in handle_request
+    File "httpcore\_sync\connection.py", line 101, in handle_request
+    File "httpcore\_sync\connection.py", line 78, in handle_request
+    File "httpcore\_sync\connection.py", line 124, in _connect
+    File "httpcore\_backends\sync.py", line 207, in connect_tcp
+    File "contextlib.py", line 162, in __exit__
+    File "httpcore\_exceptions.py", line 14, in map_exceptions
+  httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\core\utils\supabase_validator.py", line 64, in _call_rpc
+    File "httpx\_api.py", line 304, in post
+    File "httpx\_api.py", line 109, in request
+    File "httpx\_client.py", line 825, in request
+    File "httpx\_client.py", line 914, in send
+    File "httpx\_client.py", line 942, in _send_handling_auth
+    File "httpx\_client.py", line 979, in _send_handling_redirects
+    File "httpx\_client.py", line 1014, in _send_single_request
+    File "httpx\_transports\default.py", line 249, in handle_request
+    File "contextlib.py", line 162, in __exit__
+    File "httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+  httpx.ConnectError: [Errno 11001] getaddrinfo failed
 ----------------------------------------
-[10:48:36] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:45:04] [Código: LIC-011] - Error de red con Supabase: [Errno 11001] getaddrinfo failed
+Traceback:
+  Traceback (most recent call last):
+    File "httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    File "httpx\_transports\default.py", line 250, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 256, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 236, in handle_request
+    File "httpcore\_sync\connection.py", line 101, in handle_request
+    File "httpcore\_sync\connection.py", line 78, in handle_request
+    File "httpcore\_sync\connection.py", line 124, in _connect
+    File "httpcore\_backends\sync.py", line 207, in connect_tcp
+    File "contextlib.py", line 162, in __exit__
+    File "httpcore\_exceptions.py", line 14, in map_exceptions
+  httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\core\utils\supabase_validator.py", line 64, in _call_rpc
+    File "httpx\_api.py", line 304, in post
+    File "httpx\_api.py", line 109, in request
+    File "httpx\_client.py", line 825, in request
+    File "httpx\_client.py", line 914, in send
+    File "httpx\_client.py", line 942, in _send_handling_auth
+    File "httpx\_client.py", line 979, in _send_handling_redirects
+    File "httpx\_client.py", line 1014, in _send_single_request
+    File "httpx\_transports\default.py", line 249, in handle_request
+    File "contextlib.py", line 162, in __exit__
+    File "httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+  httpx.ConnectError: [Errno 11001] getaddrinfo failed
 ----------------------------------------
-[10:37:30] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:45:01] [Código: LIC-011] - Error de red con Supabase: [Errno 11001] getaddrinfo failed
+Traceback:
+  Traceback (most recent call last):
+    File "httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    File "httpx\_transports\default.py", line 250, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 256, in handle_request
+    File "httpcore\_sync\connection_pool.py", line 236, in handle_request
+    File "httpcore\_sync\connection.py", line 101, in handle_request
+    File "httpcore\_sync\connection.py", line 78, in handle_request
+    File "httpcore\_sync\connection.py", line 124, in _connect
+    File "httpcore\_backends\sync.py", line 207, in connect_tcp
+    File "contextlib.py", line 162, in __exit__
+    File "httpcore\_exceptions.py", line 14, in map_exceptions
+  httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\core\utils\supabase_validator.py", line 64, in _call_rpc
+    File "httpx\_api.py", line 304, in post
+    File "httpx\_api.py", line 109, in request
+    File "httpx\_client.py", line 825, in request
+    File "httpx\_client.py", line 914, in send
+    File "httpx\_client.py", line 942, in _send_handling_auth
+    File "httpx\_client.py", line 979, in _send_handling_redirects
+    File "httpx\_client.py", line 1014, in _send_single_request
+    File "httpx\_transports\default.py", line 249, in handle_request
+    File "contextlib.py", line 162, in __exit__
+    File "httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+  httpx.ConnectError: [Errno 11001] getaddrinfo failed
 ----------------------------------------
-[10:19:56] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:42:36] [Código: ERR-DB-01] - Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+ - 84 - 85 - invalid continuation byte
+Traceback:
+  Traceback (most recent call last):
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 84: invalid continuation byte
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+   - 84 - 85 - invalid continuation byte
 ----------------------------------------
-[09:57:47] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:42:33] [Código: ERR-DB-01] - Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+ - 84 - 85 - invalid continuation byte
+Traceback:
+  Traceback (most recent call last):
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 84: invalid continuation byte
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+   - 84 - 85 - invalid continuation byte
 ----------------------------------------
-[09:31:58] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:42:30] [Código: ERR-DB-01] - Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+ - 84 - 85 - invalid continuation byte
+Traceback:
+  Traceback (most recent call last):
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 84: invalid continuation byte
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+   - 84 - 85 - invalid continuation byte
 ----------------------------------------
-[09:21:04] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:41:51] [Código: ERR-DB-01] - Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+ - 84 - 85 - invalid continuation byte
+Traceback:
+  Traceback (most recent call last):
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 84: invalid continuation byte
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+   - 84 - 85 - invalid continuation byte
 ----------------------------------------
-[08:32:00] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+[20:41:48] [Código: ERR-DB-01] - Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+ - 84 - 85 - invalid continuation byte
+Traceback:
+  Traceback (most recent call last):
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 84: invalid continuation byte
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+   - 84 - 85 - invalid continuation byte
 ----------------------------------------
-[08:27:30] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+[20:41:45] [Código: ERR-DB-01] - Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+ - 84 - 85 - invalid continuation byte
+Traceback:
+  Traceback (most recent call last):
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 84: invalid continuation byte
+  
+  The above exception was the direct cause of the following exception:
+  
+  Traceback (most recent call last):
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: utf-8 - connection to server at "192.168.68.107", port 5432 failed: FATAL:  la autentificación password falló para el usuario «odyssea_admin»
+   - 84 - 85 - invalid continuation byte
+----------------------------------------
+[20:39:28] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.250", port 5432 failed: timeout expired
 
 Traceback:
   Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 53, in initialize
-      cls._pool = psycopg2.pool.ThreadedConnectionPool(
-                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          1, 25, # De 1 a 25 conexiones dinámicas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      ...<6 lines>...
-          options="-c statement_timeout=60000" # 60s timeout para consultas largas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      )
-      ^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 161, in __init__
-      AbstractConnectionPool.__init__(
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          self, minconn, maxconn, *args, **kwargs)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 59, in __init__
-      self._connect()
-      ~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 63, in _connect
-      conn = psycopg2.connect(*self._args, **self._kwargs)
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
-      conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
-  psycopg2.OperationalError: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  psycopg2.OperationalError: connection to server at "192.168.68.250", port 5432 failed: timeout expired
   
   
   The above exception was the direct cause of the following exception:
   
   Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\main.py", line 358, in init_system
-      DatabaseManager.initialize()
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 96, in initialize
-      raise RuntimeError(f"Error de enlace DB: {safe_err_msg}") from e
-  RuntimeError: Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: connection to server at "192.168.68.250", port 5432 failed: timeout expired
 ----------------------------------------
-[08:27:17] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+[20:39:14] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.250", port 5432 failed: timeout expired
 
 Traceback:
   Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 53, in initialize
-      cls._pool = psycopg2.pool.ThreadedConnectionPool(
-                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          1, 25, # De 1 a 25 conexiones dinámicas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      ...<6 lines>...
-          options="-c statement_timeout=60000" # 60s timeout para consultas largas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      )
-      ^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 161, in __init__
-      AbstractConnectionPool.__init__(
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          self, minconn, maxconn, *args, **kwargs)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 59, in __init__
-      self._connect()
-      ~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 63, in _connect
-      conn = psycopg2.connect(*self._args, **self._kwargs)
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
-      conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
-  psycopg2.OperationalError: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  psycopg2.OperationalError: connection to server at "192.168.68.250", port 5432 failed: timeout expired
   
   
   The above exception was the direct cause of the following exception:
   
   Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\main.py", line 358, in init_system
-      DatabaseManager.initialize()
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 96, in initialize
-      raise RuntimeError(f"Error de enlace DB: {safe_err_msg}") from e
-  RuntimeError: Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: connection to server at "192.168.68.250", port 5432 failed: timeout expired
 ----------------------------------------
-[08:27:04] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+[20:39:01] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.250", port 5432 failed: timeout expired
 
 Traceback:
   Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 53, in initialize
-      cls._pool = psycopg2.pool.ThreadedConnectionPool(
-                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          1, 25, # De 1 a 25 conexiones dinámicas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      ...<6 lines>...
-          options="-c statement_timeout=60000" # 60s timeout para consultas largas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      )
-      ^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 161, in __init__
-      AbstractConnectionPool.__init__(
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          self, minconn, maxconn, *args, **kwargs)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 59, in __init__
-      self._connect()
-      ~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 63, in _connect
-      conn = psycopg2.connect(*self._args, **self._kwargs)
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
-      conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
-  psycopg2.OperationalError: connection to server at "192.168.68.105", port 5432 failed: timeout expired
+    File "core\core\database\connection.py", line 49, in initialize
+    File "psycopg2\pool.py", line 161, in __init__
+    File "psycopg2\pool.py", line 59, in __init__
+    File "psycopg2\pool.py", line 63, in _connect
+    File "psycopg2\__init__.py", line 135, in connect
+  psycopg2.OperationalError: connection to server at "192.168.68.250", port 5432 failed: timeout expired
   
   
   The above exception was the direct cause of the following exception:
   
   Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\main.py", line 358, in init_system
-      DatabaseManager.initialize()
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 96, in initialize
-      raise RuntimeError(f"Error de enlace DB: {safe_err_msg}") from e
-  RuntimeError: Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-----------------------------------------
-[00:01:17] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-
-==================================================
- FECHA: 2026-08-12
-==================================================
-[23:44:35] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[23:33:38] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[23:22:42] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[23:11:33] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[21:23:33] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[21:15:14] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:59:41] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:50:49] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:29:33] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:13:36] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:04:34] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:00:53] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[19:41:45] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[19:26:08] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[19:11:59] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[19:07:01] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[18:47:06] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[18:43:32] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[18:41:17] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[18:33:30] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[08:32:41] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[08:31:09] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-
-Traceback:
-  Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 53, in initialize
-      cls._pool = psycopg2.pool.ThreadedConnectionPool(
-                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          1, 25, # De 1 a 25 conexiones dinámicas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      ...<6 lines>...
-          options="-c statement_timeout=60000" # 60s timeout para consultas largas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      )
-      ^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 161, in __init__
-      AbstractConnectionPool.__init__(
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          self, minconn, maxconn, *args, **kwargs)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 59, in __init__
-      self._connect()
-      ~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 63, in _connect
-      conn = psycopg2.connect(*self._args, **self._kwargs)
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
-      conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
-  psycopg2.OperationalError: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-  
-  
-  The above exception was the direct cause of the following exception:
-  
-  Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\main.py", line 358, in init_system
-      DatabaseManager.initialize()
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 96, in initialize
-      raise RuntimeError(f"Error de enlace DB: {safe_err_msg}") from e
-  RuntimeError: Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-----------------------------------------
-[08:30:56] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-
-Traceback:
-  Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 53, in initialize
-      cls._pool = psycopg2.pool.ThreadedConnectionPool(
-                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          1, 25, # De 1 a 25 conexiones dinámicas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      ...<6 lines>...
-          options="-c statement_timeout=60000" # 60s timeout para consultas largas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      )
-      ^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 161, in __init__
-      AbstractConnectionPool.__init__(
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          self, minconn, maxconn, *args, **kwargs)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 59, in __init__
-      self._connect()
-      ~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 63, in _connect
-      conn = psycopg2.connect(*self._args, **self._kwargs)
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
-      conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
-  psycopg2.OperationalError: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-  
-  
-  The above exception was the direct cause of the following exception:
-  
-  Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\main.py", line 358, in init_system
-      DatabaseManager.initialize()
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 96, in initialize
-      raise RuntimeError(f"Error de enlace DB: {safe_err_msg}") from e
-  RuntimeError: Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-----------------------------------------
-[08:30:43] [Código: ERR-DB-01] - Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-
-Traceback:
-  Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 53, in initialize
-      cls._pool = psycopg2.pool.ThreadedConnectionPool(
-                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          1, 25, # De 1 a 25 conexiones dinámicas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      ...<6 lines>...
-          options="-c statement_timeout=60000" # 60s timeout para consultas largas
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      )
-      ^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 161, in __init__
-      AbstractConnectionPool.__init__(
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-          self, minconn, maxconn, *args, **kwargs)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 59, in __init__
-      self._connect()
-      ~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\pool.py", line 63, in _connect
-      conn = psycopg2.connect(*self._args, **self._kwargs)
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
-      conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
-  psycopg2.OperationalError: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-  
-  
-  The above exception was the direct cause of the following exception:
-  
-  Traceback (most recent call last):
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\main.py", line 358, in init_system
-      DatabaseManager.initialize()
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-    File "C:\Users\USUARIO\Documents\Proyectos\Odyssea\core\core\database\connection.py", line 96, in initialize
-      raise RuntimeError(f"Error de enlace DB: {safe_err_msg}") from e
-  RuntimeError: Error de enlace DB: connection to server at "192.168.68.105", port 5432 failed: timeout expired
-----------------------------------------
-
-==================================================
- FECHA: 2026-08-11
-==================================================
-[20:57:24] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:52:36] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:46:17] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:37:15] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:29:58] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[20:12:38] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[19:05:22] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[18:58:01] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[18:24:44] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[16:45:24] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
-----------------------------------------
-[16:34:11] [Código: UPD-SAME] - Versión remota 0.1.13 <= local 0.1.13, sin actualización
+    File "core\main.py", line 343, in init_system
+    File "core\core\database\connection.py", line 92, in initialize
+  RuntimeError: Error de enlace DB: connection to server at "192.168.68.250", port 5432 failed: timeout expired
 ----------------------------------------
