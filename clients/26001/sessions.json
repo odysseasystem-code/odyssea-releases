@@ -646,5 +646,17 @@
     "date_tampering_detected": false,
     "violation_attempt": false,
     "revoked": false
+  },
+  "CC:3A:0E:BF:58:81": {
+    "session_id": "6055e805-4f66-4fe7-8616-893ef0b8d1bd",
+    "workstation": "uuzcategui",
+    "ip_local": "192.168.68.107",
+    "ip_publica": "45.198.56.67",
+    "user": "Usuario",
+    "heartbeat": "2026-12-04T20:45:27.951707",
+    "os_version": "Windows 11",
+    "date_tampering_detected": false,
+    "violation_attempt": false,
+    "revoked": false
   }
 }
